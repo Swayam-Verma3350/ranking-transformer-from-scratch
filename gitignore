@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# generated/runtime artifacts — keep the repo light, these regenerate on run
+ranking_project/
+*.pt
